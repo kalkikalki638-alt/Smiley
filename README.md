@@ -22,11 +22,46 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smiley Face</title>
+</head>
+<body>
+    <canvas id="myCanvas" width="300" height="300"
+    style="border:1px solid black;">
+    </canvas>
 
+    <script>
+        var c = document.getElementById("myCanvas");
+        var ctx = c.getContext("2d");
+
+        // Face
+        ctx.beginPath();
+        ctx.arc(150, 150, 100, 0, 2 * Math.PI);
+        ctx.fillStyle = "yellow";
+        ctx.fill();
+        ctx.stroke();
+
+        // Eyes
+        ctx.beginPath();
+        ctx.arc(115, 120, 10, 0, 2 * Math.PI);
+        ctx.arc(185, 120, 10, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        // Smile
+        ctx.beginPath();
+        ctx.arc(150, 155, 50, 0, Math.PI);
+        ctx.stroke();
+    </script>
+</body>
+</html>
 
 
 ## OUTPUT
 
+<img width="511" height="372" alt="Screenshot 2026-12-06 010240" src="https://github.com/user-attachments/assets/34ff6fd8-0788-4e6c-84fb-849d2a8299da" />
 
 
 ## RESULT
